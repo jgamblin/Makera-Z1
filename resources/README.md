@@ -33,6 +33,8 @@ A condensed pocket reference. Full tested values are in [`/materials-and-setting
 
 *(Add wiring diagrams, connector pinouts, and custom harness documentation here.)*
 
+- [A-axis (4th axis) connector pinout](a-axis-connector-pinout.md): Molex Micro-Fit 3.0, 2 x 4
+
 Suggested files to add:
 - `z1-controller-pinout.svg` — controller board connector diagram
 - `laser-module-wiring.svg` — laser module harness
