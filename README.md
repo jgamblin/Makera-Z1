@@ -1,6 +1,6 @@
 # Makera Z1 Open Lab
 
-A public build log and reference library for work done on the [Makera Z1](https://makera.com/) hybrid desktop CNC mill and 5W diode laser.
+A public build log and reference library for work done on the [Makera Z1](https://makera.com/) desktop CNC mill and its optional 5W diode laser module.
 
 This repository tracks real machine work: projects, CAM settings, material tests, tooling, and maintenance notes. It is intended as a practical operating notebook, including mistakes, adjustments, and repeatable settings.
 
@@ -35,13 +35,15 @@ This repository tracks real machine work: projects, CAM settings, material tests
 | Attribute | Value |
 |---|---|
 | Machine | Makera Z1 |
-| Work area (XY) | 200 x 200 mm (nominal) |
-| Z travel | About 50 mm |
-| Spindle | Brushless, 10,000 to 24,000 RPM |
-| Laser module | 5W diode, 450 nm |
-| Controller | Makera proprietary, GRBL-based |
-| Software | Makera CAM, LightBurn, Fusion 360, VCarve |
-| Connectivity | USB, Wi-Fi |
+| Work area (X x Y x Z) | 200 x 200 x 100 mm |
+| 4th axis work area (optional module) | Diameter 80 mm x 150 mm length |
+| Spindle | 150 W, 0 to 13,000 RPM, closed-loop speed control |
+| Collet | 1/8" (3.175 mm) standard; 1/4", 6 mm, 4 mm and 3 mm optional |
+| Max travel speed | 1200 mm/min (Z1), 2000 mm/min (Z1 Pro) |
+| Laser module | Optional, 5W diode, 445 nm |
+| Controller | Makera firmware (not Grbl) |
+| Software | Makera Studio, Makera App, LightBurn, Fusion 360, VCarve |
+| Connectivity | USB, Wi-Fi, Bluetooth (Wi-Fi setup) |
 
 ## Pre-Flight Safety Checklist
 

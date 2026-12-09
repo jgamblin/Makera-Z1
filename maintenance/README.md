@@ -9,7 +9,7 @@ This folder tracks everything needed to keep the Makera Z1 running reliably: cal
 | Date | Axis / Parameter | Before | After | Method | Notes |
 |---|---|---|---|---|---|
 | 2026-01-01 | XY squareness | — | 0.05 mm / 200 mm | Dial indicator + reference square | Initial setup |
-| 2026-01-01 | Z-probe offset | — | calibrated | Makera CAM auto-probe | Initial setup |
+| 2026-01-01 | Z-probe offset | — | calibrated | Makera Studio auto-probe | Initial setup |
 
 ---
 
@@ -18,7 +18,7 @@ This folder tracks everything needed to keep the Makera Z1 running reliably: cal
 | Date | Component | Previous Version | New Version | Notes |
 |---|---|---|---|---|
 | 2026-01-01 | Makera Z1 firmware | — | v1.0.0 | Initial flash |
-| 2026-01-01 | Makera CAM | — | v1.0.0 | Initial install |
+| 2026-01-01 | Makera Studio | - | v1.0.0 | Initial install |
 | 2026-01-01 | LightBurn | — | v1.7.x | Initial install |
 
 ---

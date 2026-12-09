@@ -12,19 +12,23 @@ A condensed pocket reference. Full tested values are in [`/materials-and-setting
 
 | Material | Feed (mm/min) | Speed (RPM) | DOC (mm) | WOC (mm) |
 |---|---|---|---|---|
-| Aluminium 6061 | 400–600 | 18 000–22 000 | 0.3–0.5 | 1–1.5 |
-| Brass C360 | 300–400 | 16 000–18 000 | 0.2–0.4 | 0.8–1.2 |
-| Hardwood | 800–1 500 | 18 000–24 000 | 1–3 | 1.5–3 |
-| MDF | 1 000–1 800 | 20 000–24 000 | 2–4 | 2–4 |
-| Acrylic (cast) | 600–1 000 | 16 000–20 000 | 0.5–1.5 | 1–2 |
+| Aluminium 6061 | 220–330 | 10 000–12 000 | 0.3–0.5 | 1–1.5 |
+| Brass C360 | 190–270 | 10 000–12 000 | 0.2–0.4 | 0.8–1.2 |
+| Hardwood | 440–810 | 10 000–13 000 | 1–3 | 1.5–3 |
+| MDF | 550–980 | 11 000–13 000 | 2–4 | 2–4 |
+| Acrylic (cast) | 380–600 | 10 000–12 000 | 0.5–0.8 | 1–2 |
 
-### Laser — 5 W Diode, 450 nm
+The Z1 spindle tops out at 13 000 RPM. Feeds are scaled from the original values to keep the same chip load at these speeds. Makera recommends less than 1 mm depth per pass in aluminium and acrylic. Max travel speed is 1200 mm/min on the Z1 and 2000 mm/min on the Z1 Pro.
+
+### Laser: 5 W Diode, 445 nm (optional module)
+
+Speeds above the machine's max travel speed (1200 mm/min = 20 mm/s on the Z1, 2000 mm/min = 33 mm/s on the Z1 Pro) cannot be reached; the engraving speeds below need re-testing on the Z1.
 
 | Material | Power (%) | Speed (mm/s) | Passes |
 |---|---|---|---|
 | Anodized aluminium | 70–85 | 80–120 | 1 |
 | Plywood 3 mm (cut) | 100 | 8–12 | 3–4 |
-| Acrylic 3 mm (engrave) | 35–45 | 350–450 | 1 |
+| Acrylic 3 mm, opaque or dark (engrave) | 35–45 | 350–450 | 1 |
 | Leather 2 mm (cut) | 75–85 | 12–18 | 2 |
 
 ---
@@ -51,7 +55,7 @@ Suggested diagrams:
 
 ---
 
-## 🧲 G-code / Grbl Quick Reference
+## 🧲 G-code Quick Reference
 
 | Command | Description |
 |---|---|
@@ -61,10 +65,9 @@ Suggested diagrams:
 | `G92 X0 Y0 Z0` | Set current position as Work Zero |
 | `M3 S___` | Spindle on clockwise at given RPM |
 | `M5` | Spindle off |
-| `M8` / `M9` | Coolant on / off |
 | `F___` | Set feed rate (mm/min) |
-| `$H` | Grbl homing cycle |
-| `?` | Grbl status query |
+| `$H` | Homing cycle |
+| `?` | Status query |
 
 ---
 
@@ -73,10 +76,11 @@ Suggested diagrams:
 | Resource | URL |
 |---|---|
 | Makera official site | https://makera.com/ |
+| Makera Z1 manual (Makera Wiki) | https://wiki.makera.com/en/Z1/Manual |
+| Makera software (Makera Studio, Makera App) | https://www.makera.com/software |
 | Makera community forum | *(link when available)* |
 | LightBurn documentation | https://docs.lightburnsoftware.com/ |
 | Fusion 360 CAM tutorials | https://www.autodesk.com/products/fusion-360/blog |
-| Grbl project | https://github.com/grbl/grbl |
 | CNC Cookbook feeds & speeds | https://www.cnccookbook.com/ |
 | r/hobbycnc (Reddit) | https://www.reddit.com/r/hobbycnc/ |
 | r/lasercutting (Reddit) | https://www.reddit.com/r/lasercutting/ |
