@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="380" viewBox="0 0 440 380" font-family="Helvetica, Arial, sans-serif">
+  <title>Makera Z1 / Z1 Pro A-axis connector pinout (Molex Micro-Fit 3.0, 2 x 4)</title>
+  <rect width="440" height="380" fill="#ffffff"/>
+
+  <text x="220" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Makera Z1 / Z1 Pro A-axis connector</text>
+  <text x="220" y="50" text-anchor="middle" font-size="13" fill="#555555">Molex Micro-Fit 3.0, 2 x 4</text>
+
+  <!-- column headers -->
+  <text x="195" y="80" text-anchor="middle" font-size="12" fill="#555555">Left</text>
+  <text x="245" y="80" text-anchor="middle" font-size="12" fill="#555555">Right</text>
+
+  <!-- connector body -->
+  <rect x="160" y="88" width="120" height="236" rx="8" fill="#eeeeee" stroke="#333333" stroke-width="2"/>
+
+  <!-- pins: row 1 -->
+  <rect x="175" y="102" width="40" height="40" rx="4" fill="#2f6fd0" stroke="#1a1a1a"/>
+  <rect x="225" y="102" width="40" height="40" rx="4" fill="#e08a1e" stroke="#1a1a1a"/>
+  <!-- row 2 -->
+  <rect x="175" y="157" width="40" height="40" rx="4" fill="#2f6fd0" stroke="#1a1a1a"/>
+  <rect x="225" y="157" width="40" height="40" rx="4" fill="#e08a1e" stroke="#1a1a1a"/>
+  <!-- row 3 -->
+  <rect x="175" y="212" width="40" height="40" rx="4" fill="#333333" stroke="#1a1a1a"/>
+  <rect x="225" y="212" width="40" height="40" rx="4" fill="#d0312d" stroke="#1a1a1a"/>
+  <!-- row 4 -->
+  <rect x="175" y="267" width="40" height="40" rx="4" fill="#2e9e4f" stroke="#1a1a1a"/>
+  <rect x="225" y="267" width="40" height="40" rx="4" fill="#e8b923" stroke="#1a1a1a"/>
+
+  <!-- left labels -->
+  <g font-size="14" fill="#1a1a1a" text-anchor="end">
+    <text x="148" y="127">A-coil</text>
+    <text x="148" y="182">A-coil</text>
+    <text x="148" y="237">GND</text>
+    <text x="148" y="292">A-sig</text>
+  </g>
+  <!-- right labels -->
+  <g font-size="14" fill="#1a1a1a" text-anchor="start">
+    <text x="318" y="127">B-coil</text>
+    <text x="318" y="182">B-coil</text>
+    <text x="318" y="237">24V</text>
+    <text x="318" y="292">5V</text>
+  </g>
+
+  <!-- coil brackets -->
+  <path d="M 100 110 L 94 110 L 94 189 L 100 189" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+  <path d="M 372 110 L 378 110 L 378 189 L 372 189" fill="none" stroke="#e08a1e" stroke-width="2"/>
+
+  <text x="220" y="346" text-anchor="middle" font-size="12" fill="#555555">A-sig: limit switch, pulled up to 3.3 V by default</text>
+  <text x="220" y="364" text-anchor="middle" font-size="12" fill="#555555">Pulling it to 0 V turns the sensor off</text>
+</svg>
