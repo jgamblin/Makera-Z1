@@ -10,6 +10,8 @@ Makera does not publish this pinout. It was measured on a Makera Z1 Pro.
 
 ## Pinout
 
+View: from the bed, looking toward the back of the machine.
+
 ![A-axis connector pinout diagram](a-axis-connector-pinout.svg)
 
 | Row | Left | Right |

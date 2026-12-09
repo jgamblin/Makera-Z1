@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="380" viewBox="0 0 440 380" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="404" viewBox="0 0 440 404" font-family="Helvetica, Arial, sans-serif">
   <title>Makera Z1 / Z1 Pro A-axis connector pinout (Molex Micro-Fit 3.0, 2 x 4)</title>
-  <rect width="440" height="380" fill="#ffffff"/>
+  <rect width="440" height="404" fill="#ffffff"/>
 
   <text x="220" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Makera Z1 / Z1 Pro A-axis connector</text>
   <text x="220" y="50" text-anchor="middle" font-size="13" fill="#555555">Molex Micro-Fit 3.0, 2 x 4</text>
+  <text x="220" y="72" text-anchor="middle" font-size="13" font-style="italic" fill="#1a1a1a">View: from the bed, looking toward the back of the machine</text>
+
+  <g transform="translate(0,24)">
 
   <!-- column headers -->
   <text x="195" y="80" text-anchor="middle" font-size="12" fill="#555555">Left</text>
@@ -46,4 +49,5 @@
 
   <text x="220" y="346" text-anchor="middle" font-size="12" fill="#555555">A-sig: limit switch, pulled up to 3.3 V by default</text>
   <text x="220" y="364" text-anchor="middle" font-size="12" fill="#555555">Pulling it to 0 V turns the sensor off</text>
+  </g>
 </svg>
