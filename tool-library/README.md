@@ -22,8 +22,8 @@ tool-library/
 *(Describe import steps once you have exported a library from Makera Studio.)*
 
 ### LightBurn
-1. Open LightBurn → **Edit → Material Library**.
-2. Click **Import** and select the `.clb` file from `lightburn/`.
+1. In LightBurn, open the Library window (**Window → Library**).
+2. Click **Load** and select the `.clb` file from `lightburn/`.
 
 ### Fusion 360
 1. Open Fusion 360 → **Manufacture** workspace.

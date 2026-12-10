@@ -37,8 +37,8 @@ Track cumulative spindle hours to know when to inspect bearings and brushes.
 
 | Interval | Component | Lubricant | Last Done | Next Due |
 |---|---|---|---|---|
-| Every 20 h | Z-axis lead screw | PTFE dry lube | 2026-01-01 | *(calculate)* |
-| Every 20 h | X/Y linear rails | Light machine oil | 2026-01-01 | *(calculate)* |
+| Every 20 h | X/Y/Z lead screws (Z1) or ball screws (Z1 Pro) | PTFE dry lube (lead screws) or grease (ball screws) | 2026-01-01 | *(calculate)* |
+| Every 20 h | Linear rails | Light machine oil | 2026-01-01 | *(calculate)* |
 | Every 50 h | All axes | Full inspection + re-lube | — | — |
 
 ---

@@ -54,7 +54,7 @@ Use this checklist before every job.
 | 1 | Ventilation and fume extraction are running | ☐ |
 | 2 | Proper laser safety eyewear is worn for laser jobs | ☐ |
 | 3 | Workpiece is securely clamped or vacuum-held | ☐ |
-| 4 | Tool is correctly seated and collet is tightened | ☐ |
+| 4 | Tool is fully seated in the quick-change collet (bit collar against the collet) | ☐ |
 | 5 | Work zero and Z zero are set and verified | ☐ |
 | 6 | CAM preview and machine origin match | ☐ |
 | 7 | Feed-hold and emergency stop are immediately accessible | ☐ |

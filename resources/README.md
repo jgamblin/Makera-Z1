@@ -12,17 +12,17 @@ A condensed pocket reference. Full tested values are in [`/materials-and-setting
 
 | Material | Feed (mm/min) | Speed (RPM) | DOC (mm) | WOC (mm) |
 |---|---|---|---|---|
-| Aluminium 6061 | 220–330 | 10 000–12 000 | 0.3–0.5 | 1–1.5 |
-| Brass C360 | 190–270 | 10 000–12 000 | 0.2–0.4 | 0.8–1.2 |
+| Aluminium 6061 | 200–250 | 12 000–13 000 | 0.3–0.5 | 1–1.5 |
+| Brass C360 | 150–200 | 12 000–13 000 | 0.2–0.4 | 0.8–1.2 |
 | Hardwood | 440–810 | 10 000–13 000 | 1–3 | 1.5–3 |
 | MDF | 550–980 | 11 000–13 000 | 2–4 | 2–4 |
 | Acrylic (cast) | 380–600 | 10 000–12 000 | 0.5–0.8 | 1–2 |
 
-The Z1 spindle tops out at 13 000 RPM. Feeds are scaled from the original values to keep the same chip load at these speeds. Makera recommends less than 1 mm depth per pass in aluminium and acrylic. Max travel speed is 1200 mm/min on the Z1 and 2000 mm/min on the Z1 Pro.
+The Z1 spindle tops out at 13 000 RPM. Aluminium and brass values are from published Z1 test cuts; the others are scaled from the original values to keep the same chip load at these speeds. Makera recommends less than 1 mm depth per pass in aluminium and acrylic. Max travel speed is 1200 mm/min on the Z1 and 2000 mm/min on the Z1 Pro.
 
 ### Laser: 5 W Diode, 445 nm (optional module)
 
-Speeds above the machine's max travel speed (1200 mm/min = 20 mm/s on the Z1, 2000 mm/min = 33 mm/s on the Z1 Pro) cannot be reached; the engraving speeds below need re-testing on the Z1.
+Engraving speeds are not yet verified on the Z1 and look far too high: published Z1 laser tests engrave wood at about 1500 to 3000 mm/min (25 to 50 mm/s). Re-test before relying on them. Makera's FAQ says the laser cannot cut acrylic; cut acrylic with an end mill.
 
 | Material | Power (%) | Speed (mm/s) | Passes |
 |---|---|---|---|

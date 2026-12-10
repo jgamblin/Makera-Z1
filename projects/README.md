@@ -16,6 +16,7 @@ Each subfolder in this directory represents a single completed (or in-progress) 
 
 | Project | Status | Material | Date |
 |---|---|---|---|
+| `bigfoot-19g/` | Planning | TBD | 2026-07-21 |
 | `first-coin-laser-test/` | Planning | TBD | 2026-07-21 |
 | `_template/` | — | — | — |
 | *(add rows as projects grow)* | | | |

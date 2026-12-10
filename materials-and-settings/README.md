@@ -8,7 +8,7 @@ A central reference database for every material tested on the Makera Z1. The tab
 
 ## ⚡ Laser Quick-Reference (5 W Diode, 445 nm, optional module)
 
-> **Note:** Max travel speed is 1200 mm/min (20 mm/s) on the Z1 and 2000 mm/min (33 mm/s) on the Z1 Pro. Engraving speeds above that cannot be reached and need re-testing on the Z1. Clear acrylic is transparent at 445 nm, so the acrylic rows apply to opaque or dark acrylic only.
+> **Note:** The engraving speeds below are not yet verified on the Z1 and look far too high: published Z1 laser tests engrave wood at about 1500 to 3000 mm/min (25 to 50 mm/s). Re-test before relying on them. Clear acrylic is transparent at 445 nm, so the acrylic engraving rows apply to opaque or dark acrylic only.
 
 ### Engraving
 
@@ -26,11 +26,12 @@ A central reference database for every material tested on the Makera Z1. The tab
 
 ### Cutting
 
+Makera's FAQ says the laser cannot cut acrylic. Cut acrylic with an end mill (see below).
+
 | Material | Power (%) | Speed (mm/s) | Passes | Air Assist | Notes |
 |---|---|---|---|---|---|
 | Plywood (3 mm) | 100 | 10 | 3 | On | Elevate off bed for clean back |
 | MDF (3 mm) | 100 | 8 | 4 | On | |
-| Acrylic (cast, 3 mm, opaque or dark) | 100 | 6 | 4 | Off | Air assist can cause flaming; clear acrylic will not cut |
 | Cardstock | 60 | 50 | 1 | Off | |
 | Leather (2 mm) | 80 | 15 | 2 | On | |
 
@@ -38,22 +39,22 @@ A central reference database for every material tested on the Makera Z1. The tab
 
 ## 🔧 CNC Mill Quick-Reference
 
-> **Note:** The Z1 spindle runs 0 to 13 000 RPM. Feeds and plunge rates are scaled from the original values to keep the same chip load at these speeds. Makera recommends less than 1 mm depth per pass in aluminium and acrylic.
+> **Note:** The Z1 spindle runs 0 to 13 000 RPM. Aluminium and brass values are from published Z1 test cuts (12 000 to 13 000 RPM); the others are scaled from the original values to keep the same chip load at these speeds. Makera recommends less than 1 mm depth per pass in aluminium and acrylic.
 
 ### Anodized / Bare Aluminium (6061)
 
 | Operation | Tool | Feed (mm/min) | Plunge (mm/min) | Speed (RPM) | WOC | DOC | Notes |
 |---|---|---|---|---|---|---|---|
-| Adaptive rough | 3.175 mm 2-fl | 300 | 90 | 12 000 | 1.5 mm | 0.5 mm | Use air blow; the Z1 has no coolant system |
-| Contour finish | 3.175 mm 2-fl | 220 | 80 | 12 000 | 0.2 mm | 0.8 mm | |
-| Engrave / V-carve | 60° V-bit | 200 | 70 | 12 000 | - | 0.3 mm | |
+| Adaptive rough | 3.175 mm 2-fl | 250 | 60 | 12 000 | 1.5 mm | 0.5 mm | Use air blow; the Z1 has no coolant system |
+| Contour finish | 3.175 mm 2-fl | 200 | 60 | 12 000 | 0.2 mm | 0.8 mm | |
+| Engrave / V-carve | 60° V-bit | 200 | 60 | 12 000 | - | 0.3 mm | |
 
 ### Brass (C360 Free-Machining)
 
 | Operation | Tool | Feed (mm/min) | Plunge (mm/min) | Speed (RPM) | WOC | DOC | Notes |
 |---|---|---|---|---|---|---|---|
-| Adaptive rough | 3.175 mm 2-fl | 260 | 75 | 12 000 | 1 mm | 0.3 mm | Lubricate with cutting oil |
-| Contour finish | 3.175 mm 2-fl | 200 | 70 | 12 000 | 0.1 mm | 0.8 mm | |
+| Adaptive rough | 3.175 mm 2-fl | 200 | 50 | 12 000 | 1 mm | 0.3 mm | Lubricate with cutting oil |
+| Contour finish | 3.175 mm 2-fl | 150 | 50 | 12 000 | 0.1 mm | 0.8 mm | |
 
 ### Hardwood (Oak, Maple)
 
