@@ -41,7 +41,7 @@ This repository tracks real machine work: projects, CAM settings, material tests
 | Collet | 1/8" (3.175 mm) standard; 1/4", 6 mm, 4 mm and 3 mm optional |
 | Max travel speed | 1200 mm/min (Z1), 2000 mm/min (Z1 Pro) |
 | Laser module | Optional, 5W diode, 445 nm |
-| Controller | Makera firmware (not Grbl) |
+| Controller | Smoothieware-based motion firmware, plus Makera firmware on the ESP32 (Wi-Fi/Bluetooth) |
 | Software | Makera Studio, Makera App, LightBurn, Fusion 360, VCarve |
 | Connectivity | USB, Wi-Fi, Bluetooth (Wi-Fi setup) |
 
