@@ -44,12 +44,12 @@
 
 List each CAM operation in order of execution.
 
-| # | Operation | Tool | Doc | WOC | Stepdown | Feed (mm/min) | Speed (RPM) | Notes |
+| # | Operation | Tool | Total depth | WOC | Stepdown | Feed (mm/min) | Speed (RPM) | Notes |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Adaptive clearing | 3.175 mm 2-flute | 6 mm | 1.5 mm | 0.5 mm | 600 | 18 000 | |
-| 2 | Contour finish | 3.175 mm 2-flute | 5 mm | 0.2 mm | 0.3 mm | 400 | 20 000 | |
+| 1 | Adaptive clearing | 3.175 mm 2-flute | 6 mm | 1.5 mm | 0.5 mm | 400 | 12 000 | |
+| 2 | Contour finish | 3.175 mm 2-flute | 5 mm | 0.2 mm | 0.3 mm | 240 | 12 000 | |
 
-*(Doc = depth of cut / stepdown; WOC = width of cut / stepover)*
+*(Total depth = full depth of the operation; Stepdown = depth per pass; WOC = width of cut / stepover)*
 
 ---
 
