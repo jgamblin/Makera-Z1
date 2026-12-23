@@ -8,7 +8,7 @@ Exported tool definitions for the software packages used with the Makera Z1. Imp
 
 ```
 tool-library/
-├── makera-cam/        # Tool tables for Makera CAM
+├── makera-studio/     # Tool tables for Makera Studio
 ├── lightburn/         # Material library / cut settings presets (.clb)
 ├── fusion-360/        # Fusion 360 tool library (.json)
 └── vcarve/            # VCarve / Aspire tool database (.vtdb)
@@ -18,12 +18,12 @@ tool-library/
 
 ## How to Import
 
-### Makera CAM
-*(Describe import steps once you have exported a library from Makera CAM.)*
+### Makera Studio
+*(Describe import steps once you have exported a library from Makera Studio.)*
 
 ### LightBurn
-1. Open LightBurn → **Edit → Material Library**.
-2. Click **Import** and select the `.clb` file from `lightburn/`.
+1. In LightBurn, open the Library window (**Window → Library**).
+2. Click **Load** and select the `.clb` file from `lightburn/`.
 
 ### Fusion 360
 1. Open Fusion 360 → **Manufacture** workspace.
